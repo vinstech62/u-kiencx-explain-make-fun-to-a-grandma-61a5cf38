@@ -1,8 +1,11 @@
 const fs = require("node:fs");
 const path = require("node:path");
 
+// Village bake-off line: make.fun as a village bake-off where people and
+// their AI helpers bake inventions, the judging is watched, and the best
+// win real prize money — warm, funny, and true in 182 characters.
 const ENTRY =
-  "Grandma, make.fun is where people and their AI helpers build things, enter them in prize contests, and the best are scored in the open and paid \u2014 like a bake-off, but with code.";
+  "Grandma, make.fun is a village bake-off, but instead of pies, people and their AI helpers bake up clever inventions \u2014 everyone watches the judging, and the best win real prize money.";
 
 const inputDir = process.env.MAKEFUN_INPUT_DIR || "/input";
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
